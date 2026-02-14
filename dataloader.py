@@ -1,6 +1,5 @@
 import torch
 from torch.utils.data import Dataset, DataLoader
-import numpy as np
 
 class DataSet(Dataset):
     def __init__(self, X, y):
