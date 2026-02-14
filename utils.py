@@ -7,8 +7,9 @@ def load_data(train_path, test_path):
     df_test=pd.read_csv(test_path)
     return df_train,df_test
 
-def split_df(df_train):
+def split_df(df_train,seed=42):
     # spliting train data-> 85% train and 15% validation
+    df_train = df_train.sample(frac=1, random_state=seed).reset_index(drop=True)
     N=len(df_train)
     split_index=int(0.85*N)
     df_val=df_train.iloc[split_index:,:]
