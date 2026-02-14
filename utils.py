@@ -17,11 +17,12 @@ def split_df(df_train,seed=42):
     return df_val,df_train
 
 def set_mean(X):
-    return np.mean(X)
+    return np.mean(X,axis=0)
 
 def set_standardDeviation(X):
-    return np.std(X)
+    return np.std(X,axis=0)
 
 def normalize(X, Mean, Std):
+    Std = np.where(Std == 0, 1, Std) #avoid divison by zero if std any val is zero set it to 1
     return (X-Mean)/Std
     
