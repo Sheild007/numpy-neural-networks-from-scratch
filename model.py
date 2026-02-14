@@ -8,24 +8,20 @@ class LinearRegressionNetwork:
         self.output_size = 1
 
         #HI initialization
-        self.W1=np.random.randn(self.input_size,self.hidden_size)*np.sqrt(2/self.input_size)
-        self.b1=np.zeros((1,self.hidden_size))
+        W1=np.random.randn(self.input_size,self.hidden_size)*np.sqrt(2/self.input_size)
+        b1=np.zeros((1,self.hidden_size))
 
-        self.W2=np.random.randn(self.hidden_size,self.output_size)*np.sqrt(2/self.hidden_size)
-        self.b2=np.zeros((1,1))
+        W2=np.random.randn(self.hidden_size,self.output_size)*np.sqrt(2/self.hidden_size)
+        b2=np.zeros((1,1))
 
         # flatten all learanble parms in one vector theta
-        self.theta = self._flatten_params()
-
-    def _flatten_params(self):
-        W1_flat = self.W1.flatten() 
-        b1_flat = self.b1.flatten()  
-        W2_flat = self.W2.flatten()  
-        b2_flat = self.b2.flatten() 
-
-        theta = np.concatenate([W1_flat, b1_flat, W2_flat, b2_flat])
-        return theta.reshape(-1, 1)  # Shape: (d, 1)
-    
+        self.theta = np.concatenate([
+            W1.flatten(),
+            b1.flatten(),
+            W2.flatten(),
+            b2.flatten()
+        ]).reshape(-1, 1)
+            
     def feed_forward(self, X_b):
         # Ensure X_b has the correct shape
         if X_b.shape[1] != self.input_size:
@@ -38,7 +34,6 @@ class LinearRegressionNetwork:
         loss = (1 / (2 * N)) * np.sum((groundTruth - y_hat) ** 2)
         return loss
        
-
     def compute_gradient(self, X_b, Y_b, y_hat):
        # Ensure X_b has the correct shape
         if X_b.shape[1] != self.input_size:
