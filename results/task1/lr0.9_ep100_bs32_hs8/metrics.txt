@@ -1,0 +1,7 @@
+Learning Rate: 0.9
+Epochs: 100
+Batch Size: 32
+
+=== Test Metrics ===
+Test Loss (MSE): 0.184422
+R² Score: 0.708432

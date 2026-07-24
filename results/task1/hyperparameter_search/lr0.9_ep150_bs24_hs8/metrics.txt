@@ -1,0 +1,12 @@
+Configuration: lr=0.9, epochs=150, batch_size=24, hidden_size=8
+
+=== Loss Metrics ===
+Test Loss (MSE): 0.163338
+RMSE: 0.571556
+
+=== Accuracy Metrics ===
+R² Score: 0.741764
+MAE (Mean Absolute Error): 0.404799
+Median AE: 0.289005
+MAPE (Mean Absolute Percentage Error): 24.12%
+Accuracy (±0.5 threshold): 73.56%

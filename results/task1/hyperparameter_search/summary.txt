@@ -1,0 +1,49 @@
+HYPERPARAMETER SEARCH SUMMARY - TASK 1
+================================================================================
+
+Best Configuration (by R² Score):
+  Learning Rate: 0.9
+  Epochs: 100
+  Batch Size: 32
+  Hidden Size: 8
+  Test Loss: 0.159116
+  Test R² Score: 0.748439
+
+All Results:
+         lr  epochs  batch_size  hidden_size  test_loss   test_r2       mae        mape   accuracy  median_ae      rmse                                                  config_dir
+0   0.01000     100          32            2   0.207093  0.672590  0.457593   26.734784  67.398844   0.330394  0.643572   results/task1/hyperparameter_search/lr0.01_ep100_bs32_hs2
+1   0.01000     100          32            8   0.206686  0.673233  0.462813   27.779196  67.745665   0.341348  0.642940   results/task1/hyperparameter_search/lr0.01_ep100_bs32_hs8
+2   0.01000     100          64            2   0.220551  0.651313  0.475182   28.015175  65.780347   0.351046  0.664154   results/task1/hyperparameter_search/lr0.01_ep100_bs64_hs2
+3   0.01000     100          64            8   0.218232  0.654978  0.474464   27.841456  65.472062   0.353520  0.660655   results/task1/hyperparameter_search/lr0.01_ep100_bs64_hs8
+4   0.01000     100          24            2   0.203044  0.678990  0.458090   27.377723  67.630058   0.337496  0.637251   results/task1/hyperparameter_search/lr0.01_ep100_bs24_hs2
+5   0.01000     100          24            8   0.204061  0.677382  0.464115   28.279202  67.129094   0.347907  0.638844   results/task1/hyperparameter_search/lr0.01_ep100_bs24_hs8
+6   0.01000     150          32            2   0.203513  0.678249  0.455839   26.985865  67.861272   0.331749  0.637986   results/task1/hyperparameter_search/lr0.01_ep150_bs32_hs2
+7   0.01000     150          32            8   0.201230  0.681859  0.455489   27.269049  67.899807   0.334582  0.634397   results/task1/hyperparameter_search/lr0.01_ep150_bs32_hs8
+8   0.01000     150          64            2   0.212590  0.663898  0.465777   27.446167  66.705202   0.347230  0.652058   results/task1/hyperparameter_search/lr0.01_ep150_bs64_hs2
+9   0.01000     150          64            8   0.211478  0.665656  0.467189   27.801538  67.167630   0.346018  0.650351   results/task1/hyperparameter_search/lr0.01_ep150_bs64_hs8
+10  0.01000     150          24            2   0.197888  0.687142  0.451060   26.727485  68.362235   0.331348  0.629107   results/task1/hyperparameter_search/lr0.01_ep150_bs24_hs2
+11  0.01000     150          24            8   0.197908  0.687110  0.452328   27.131081  67.822736   0.332504  0.629140   results/task1/hyperparameter_search/lr0.01_ep150_bs24_hs8
+12  0.00001     100          32            2   1.922437 -2.039344  1.579646   69.642385  17.572254   1.351968  1.960835  results/task1/hyperparameter_search/lr1e-05_ep100_bs32_hs2
+13  0.00001     100          32            8   0.662323 -0.047123  0.837849   46.290810  42.697495   0.600977  1.150932  results/task1/hyperparameter_search/lr1e-05_ep100_bs32_hs8
+14  0.00001     100          64            2   3.108707 -3.914821  2.190678  110.370888   1.387283   1.964880  2.493474  results/task1/hyperparameter_search/lr1e-05_ep100_bs64_hs2
+15  0.00001     100          64            8   1.174560 -0.856962  1.139401   50.359337  34.566474   0.808437  1.532684  results/task1/hyperparameter_search/lr1e-05_ep100_bs64_hs8
+16  0.00001     100          24            2   1.481864 -1.342804  1.312802   55.124434  28.285164   1.044722  1.721548  results/task1/hyperparameter_search/lr1e-05_ep100_bs24_hs2
+17  0.00001     100          24            8   0.581601  0.080497  0.813855   50.496480  39.499037   0.638525  1.078519  results/task1/hyperparameter_search/lr1e-05_ep100_bs24_hs8
+18  0.00001     150          32            2   1.322957 -1.091576  1.217049   51.349663  32.023121   0.918046  1.626627  results/task1/hyperparameter_search/lr1e-05_ep150_bs32_hs2
+19  0.00001     150          32            8   0.562966  0.109958  0.812569   52.240446  38.227360   0.665626  1.061100  results/task1/hyperparameter_search/lr1e-05_ep150_bs32_hs8
+20  0.00001     150          64            2   2.408285 -2.807464  1.852337   87.556825   9.171484   1.623454  2.194669  results/task1/hyperparameter_search/lr1e-05_ep150_bs64_hs2
+21  0.00001     150          64            8   0.815135 -0.288716  0.915234   44.429790  42.736031   0.594665  1.276820  results/task1/hyperparameter_search/lr1e-05_ep150_bs64_hs8
+22  0.00001     150          24            2   1.007935 -0.593530  1.027201   46.544991  37.071291   0.667906  1.419813  results/task1/hyperparameter_search/lr1e-05_ep150_bs24_hs2
+23  0.00001     150          24            8   0.535279  0.153732  0.813921   55.296668  36.493256   0.698445  1.034678  results/task1/hyperparameter_search/lr1e-05_ep150_bs24_hs8
+24  0.90000     100          32            2   0.195388  0.691094  0.455012   28.274457  68.516378   0.347699  0.625121    results/task1/hyperparameter_search/lr0.9_ep100_bs32_hs2
+25  0.90000     100          32            8   0.159116  0.748439  0.388533   22.507150  74.219653   0.258540  0.564121    results/task1/hyperparameter_search/lr0.9_ep100_bs32_hs8
+26  0.90000     100          64            2   0.217075  0.656808  0.509116   34.464047  58.843931   0.425265  0.658900    results/task1/hyperparameter_search/lr0.9_ep100_bs64_hs2
+27  0.90000     100          64            8   0.185095  0.707367  0.414256   22.311113  72.562620   0.276875  0.608433    results/task1/hyperparameter_search/lr0.9_ep100_bs64_hs8
+28  0.90000     100          24            2   0.218809  0.654066  0.466872   26.068004  66.936416   0.321388  0.661527    results/task1/hyperparameter_search/lr0.9_ep100_bs24_hs2
+29  0.90000     100          24            8   0.177396  0.719540  0.427892   26.240268  70.520231   0.305945  0.595644    results/task1/hyperparameter_search/lr0.9_ep100_bs24_hs8
+30  0.90000     150          32            2   0.196791  0.688877  0.456470   28.556523  68.824663   0.343511  0.627361    results/task1/hyperparameter_search/lr0.9_ep150_bs32_hs2
+31  0.90000     150          32            8   0.160255  0.746640  0.400104   24.159225  73.718690   0.283775  0.566135    results/task1/hyperparameter_search/lr0.9_ep150_bs32_hs8
+32  0.90000     150          64            2   0.213912  0.661808  0.492958   32.199130  61.888247   0.388681  0.654083    results/task1/hyperparameter_search/lr0.9_ep150_bs64_hs2
+33  0.90000     150          64            8   0.172339  0.727535  0.433565   27.586869  69.325626   0.332798  0.587093    results/task1/hyperparameter_search/lr0.9_ep150_bs64_hs8
+34  0.90000     150          24            2   0.199551  0.684512  0.472989   31.882541  63.275530   0.381161  0.631746    results/task1/hyperparameter_search/lr0.9_ep150_bs24_hs2
+35  0.90000     150          24            8   0.163338  0.741764  0.404799   24.123433  73.564547   0.289005  0.571556    results/task1/hyperparameter_search/lr0.9_ep150_bs24_hs8
